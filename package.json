@@ -1,0 +1,27 @@
+{
+  "name": "kanji-quiz",
+  "version": "1.0.0",
+  "description": "日本語学習者のためのN1・ビジネス用語 漢字読みクイズ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hojun3940/kanji-quiz.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/hojun3940/kanji-quiz/issues"
+  },
+  "homepage": "https://github.com/hojun3940/kanji-quiz#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
