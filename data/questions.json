@@ -1,0 +1,102 @@
+[
+  {
+    "id": "q001",
+    "sentence": "新規事業の計画を最後まで遂行する。",
+    "target": "遂行",
+    "answer": "すいこう",
+    "distractors": ["ついこう", "すいぎょう", "ずいこう"],
+    "otherValidReadings": [],
+    "meaningKo": "수행 (끝까지 해냄)",
+    "tags": ["N1", "business"]
+  },
+  {
+    "id": "q002",
+    "sentence": "為替の変動が今期の業績に大きく影響した。",
+    "target": "為替",
+    "answer": "かわせ",
+    "distractors": ["いがえ", "ためかえ", "かわがえ"],
+    "otherValidReadings": [],
+    "meaningKo": "환, 환율 (외환)",
+    "tags": ["N1", "business", "jukujikun"]
+  },
+  {
+    "id": "q003",
+    "sentence": "売掛金と買掛金を相殺して処理する。",
+    "target": "相殺",
+    "answer": "そうさい",
+    "distractors": ["あいさい", "そうせつ", "しょうさい"],
+    "otherValidReadings": ["そうさつ"],
+    "meaningKo": "상쇄",
+    "tags": ["N1", "business", "accounting"]
+  },
+  {
+    "id": "q004",
+    "sentence": "プロジェクトの進捗を週に一度報告してください。",
+    "target": "進捗",
+    "answer": "しんちょく",
+    "distractors": ["しんしょう", "しんちょう", "しんほ"],
+    "otherValidReadings": [],
+    "meaningKo": "진척 (진행 상황)",
+    "tags": ["N1", "business"]
+  },
+  {
+    "id": "q005",
+    "sentence": "設備の購入について稟議を上げる。",
+    "target": "稟議",
+    "answer": "りんぎ",
+    "distractors": ["ひんぎ", "りんき", "ほんぎ"],
+    "otherValidReadings": [],
+    "meaningKo": "품의 (결재를 올림)",
+    "tags": ["N1", "business"]
+  },
+  {
+    "id": "q006",
+    "sentence": "取引先と納期について折衝を重ねた。",
+    "target": "折衝",
+    "answer": "せっしょう",
+    "distractors": ["せっちゅう", "おりしょう", "せっしょ"],
+    "otherValidReadings": [],
+    "meaningKo": "절충, 교섭 (협상)",
+    "tags": ["N1", "business"]
+  },
+  {
+    "id": "q007",
+    "sentence": "契約書の所定の欄に押印をお願いします。",
+    "target": "押印",
+    "answer": "おういん",
+    "distractors": ["おしいん", "こういん", "おうがん"],
+    "otherValidReadings": [],
+    "meaningKo": "날인 (도장을 찍음)",
+    "tags": ["N1", "business"]
+  },
+  {
+    "id": "q008",
+    "sentence": "人材紹介会社に転職先を斡旋してもらった。",
+    "target": "斡旋",
+    "answer": "あっせん",
+    "distractors": ["かんせん", "あっせい", "あくせん"],
+    "otherValidReadings": [],
+    "meaningKo": "알선",
+    "tags": ["N1", "business"]
+  },
+  {
+    "id": "q009",
+    "sentence": "新制度は来年度から漸次導入される予定だ。",
+    "target": "漸次",
+    "answer": "ぜんじ",
+    "distractors": ["ざんじ", "せんじ", "ぜんし"],
+    "otherValidReadings": [],
+    "meaningKo": "점차 (차츰)",
+    "tags": ["N1", "business"]
+  },
+  {
+    "id": "q010",
+    "sentence": "説明会の会場で資料を頒布した。",
+    "target": "頒布",
+    "answer": "はんぷ",
+    "distractors": ["ぶんぷ", "はんぶ", "へんぷ"],
+    "otherValidReadings": [],
+    "meaningKo": "배포 (나누어 줌)",
+    "tags": ["N1", "business"]
+  }
+]

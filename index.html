@@ -2,7 +2,14 @@
 <html lang="ja">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>漢字読みクイズ</title>
+    <style>
+      body { font-family: sans-serif; max-width: 600px; margin: 2rem auto; padding: 0 1rem; }
+      .sentence { font-size: 1.5rem; }
+      .choices { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+      button { font-size: 1.2rem; padding: .8rem; }
+    </style>
   </head>
   <body>
     <div id="app"></div>
